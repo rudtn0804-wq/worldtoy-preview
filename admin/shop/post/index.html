@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+
+<html lang="ko-kr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>변경할 게시글 선택 | 월드토이 관리자</title>
+<link rel="stylesheet" href="/worldtoy-preview/static/admin/css/base.css">
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/dark_mode.css">
+  <script src="/worldtoy-preview/static/admin/js/theme.js"></script>
+
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/nav_sidebar.css">
+  <script src="/worldtoy-preview/static/admin/js/nav_sidebar.js" defer></script>
+
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/shop/admin.css">
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/changelists.css">
+  
+    <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/forms.css">
+  
+  
+    <script src="/worldtoy-preview/admin/jsi18n.js"></script>
+  
+  
+  
+
+
+
+
+<script src="/worldtoy-preview/static/admin/js/vendor/jquery/jquery.js"></script>
+<script src="/worldtoy-preview/static/admin/js/jquery.init.js"></script>
+<script src="/worldtoy-preview/static/admin/js/core.js"></script>
+<script src="/worldtoy-preview/static/admin/js/admin/RelatedObjectLookups.js"></script>
+<script src="/worldtoy-preview/static/admin/js/actions.js"></script>
+<script src="/worldtoy-preview/static/admin/js/urlify.js"></script>
+<script src="/worldtoy-preview/static/admin/js/prepopulate.js"></script>
+<script src="/worldtoy-preview/static/admin/js/vendor/xregexp/xregexp.js"></script>
+<script src="/worldtoy-preview/static/admin/js/filters.js" defer></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/responsive.css">
+    
+
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+
+<body class=" app-shop model-post change-list"
+  data-admin-utc-offset="32400"><p class="demo-note">예시 화면입니다. 거래처, 문의, 매출은 모두 가짜 자료이며 저장과 발송은 되지 않습니다. <a href="/worldtoy-preview/">홈페이지 보기</a></p>
+<a href="#content-start" class="skip-to-content-link">메인 콘텐츠로 이동</a>
+<!-- Container -->
+<div id="container">
+
+    
+    <!-- Header -->
+    
+      <header id="header">
+        <div id="branding">
+        <div id="site-name"><a href="/worldtoy-preview/admin/">월드토이 관리자</a></div>
+        </div>
+        
+        
+        <div id="user-tools">
+            
+                환영합니다,
+                <strong>예시 관리자</strong>.
+            
+            
+                
+                    <a href="/worldtoy-preview/">사이트 보기</a> /
+                
+                
+                    
+                    
+                
+                
+                <form id="logout-form" method="post" >
+                    
+                    <button type="submit">로그아웃</button>
+                </form>
+                
+<button class="theme-toggle">
+  <span class="visually-hidden theme-label-when-auto">테마 토글 (현재 테마:자동)</span>
+  <span class="visually-hidden theme-label-when-light">테마 토글 (현재 테마: 밝음)</span>
+  <span class="visually-hidden theme-label-when-dark">테마 토글 (현재 테마: 어두움)</span>
+  <svg aria-hidden="true" class="theme-icon-when-auto">
+    <use xlink:href="#icon-auto" />
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-dark">
+    <use xlink:href="#icon-moon" />
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-light">
+    <use xlink:href="#icon-sun" />
+  </svg>
+</button>
+
+            
+        </div>
+        
+        
+        
+      </header>
+    
+    <!-- END Header -->
+    <nav class="tabs" aria-label="빠른 메뉴"><a href="/worldtoy-preview/admin/">첫 화면</a><a href="/worldtoy-preview/admin/shop/inquiry/">문의</a><a href="/worldtoy-preview/admin/shop/order/">견적·주문</a><a href="/worldtoy-preview/admin/shop/customer/">거래처</a><a href="/worldtoy-preview/admin/shop/companydoc/">보낼 서류</a><a href="/worldtoy-preview/admin/sales/">매출 현황</a><a href="/worldtoy-preview/admin/shop/product/">제품</a><a href="/worldtoy-preview/admin/shop/stockentry/">재고 기록</a><a href="/worldtoy-preview/admin/shop/category/">제품 분류</a><a href="/worldtoy-preview/admin/shop/slide/">메인 슬라이드</a><a href="/worldtoy-preview/admin/shop/post/" aria-current="page">공지·게시글</a><a href="/worldtoy-preview/admin/shop/siteinfo/">회사 정보</a><a href="/worldtoy-preview/admin/shop/user/">회원·직원 계정</a><a href="/worldtoy-preview/admin/papers/">법정 서류·서명</a><a href="/worldtoy-preview/admin/shop/accesslog/">개인정보 접속기록</a><a href="/worldtoy-preview/admin/help/">사용 설명서</a></nav>
+      <nav aria-label="사용자 위치">
+        
+<div class="breadcrumbs">
+<a href="/worldtoy-preview/admin/">홈</a>
+&rsaquo; <a data-off>월드토이</a>
+&rsaquo; 게시글
+</div>
+
+      </nav>
+    
+    
+
+    <div class="main" id="main">
+      
+        
+          
+<button class="sticky toggle-nav-sidebar" id="toggle-nav-sidebar" aria-label="토글 메뉴"></button>
+<nav class="sticky" id="nav-sidebar" aria-label="사이드바">
+  <input type="search" id="nav-filter"
+         placeholder="필터에 타이핑 시작..."
+         aria-label="탐색 항목 필터링">
+  
+
+
+  
+    <div class="app-menu0 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/inquiry/" class="section" title="거래 관리 애플리케이션의 모델">거래 관리</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-inquiry">
+              <th scope="row" id="menu0-inquiry">
+                
+                  <a href="/worldtoy-preview/admin/shop/inquiry/">문의</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-order">
+              <th scope="row" id="menu0-order">
+                
+                  <a href="/worldtoy-preview/admin/shop/order/">견적·주문</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/order/add/" class="addlink" aria-describedby="menu0-order">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-customer">
+              <th scope="row" id="menu0-customer">
+                
+                  <a href="/worldtoy-preview/admin/shop/customer/">거래처</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/customer/add/" class="addlink" aria-describedby="menu0-customer">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-companydoc">
+              <th scope="row" id="menu0-companydoc">
+                
+                  <a href="/worldtoy-preview/admin/shop/companydoc/">보낼 서류</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/companydoc/add/" class="addlink" aria-describedby="menu0-companydoc">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-sales">
+              <th scope="row" id="menu0-sales">
+                
+                  <a href="/worldtoy-preview/admin/sales/">매출 현황</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu1 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/product/" class="section" title="제품 관리 애플리케이션의 모델">제품 관리</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-product">
+              <th scope="row" id="menu1-product">
+                
+                  <a href="/worldtoy-preview/admin/shop/product/">제품</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/product/add/" class="addlink" aria-describedby="menu1-product">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-stockentry">
+              <th scope="row" id="menu1-stockentry">
+                
+                  <a href="/worldtoy-preview/admin/shop/stockentry/">재고 기록</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/stockentry/add/" class="addlink" aria-describedby="menu1-stockentry">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-category">
+              <th scope="row" id="menu1-category">
+                
+                  <a href="/worldtoy-preview/admin/shop/category/">제품 분류</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/category/add/" class="addlink" aria-describedby="menu1-category">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu2 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/slide/" class="section" title="홈페이지 애플리케이션의 모델">홈페이지</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-slide">
+              <th scope="row" id="menu2-slide">
+                
+                  <a href="/worldtoy-preview/admin/shop/slide/">메인 슬라이드</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/slide/add/" class="addlink" aria-describedby="menu2-slide">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-post current-model">
+              <th scope="row" id="menu2-post">
+                
+                  <a href="/worldtoy-preview/admin/shop/post/" aria-current="page">공지·게시글</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/post/add/" class="addlink" aria-describedby="menu2-post">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-siteinfo">
+              <th scope="row" id="menu2-siteinfo">
+                
+                  <a href="/worldtoy-preview/admin/shop/siteinfo/">회사 정보</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu3 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/user/" class="section" title="회원·보안 애플리케이션의 모델">회원·보안</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-user">
+              <th scope="row" id="menu3-user">
+                
+                  <a href="/worldtoy-preview/admin/shop/user/">회원·직원 계정</a>
+                
+              </th>
+
+              
+                <td><a data-off class="addlink" aria-describedby="menu3-user">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-papers">
+              <th scope="row" id="menu3-papers">
+                
+                  <a href="/worldtoy-preview/admin/papers/">법정 서류·서명</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-accesslog">
+              <th scope="row" id="menu3-accesslog">
+                
+                  <a href="/worldtoy-preview/admin/shop/accesslog/">개인정보 접속기록</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-help">
+              <th scope="row" id="menu3-help">
+                
+                  <a href="/worldtoy-preview/admin/help/">사용 설명서</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+
+
+</nav>
+
+        
+      
+      <main id="content-start" class="content" tabindex="-1">
+        
+          
+        
+        <!-- Content -->
+        <div id="content" class="">
+          
+          <h1>게시글</h1>
+
+          
+          
+  <div id="content-main">
+    
+        <ul class="object-tools">
+          
+            
+
+
+  
+  <li>
+    
+    <a href="/worldtoy-preview/admin/shop/post/add/" class="addlink">
+      게시글 추가
+    </a>
+  </li>
+  
+
+
+          
+        </ul>
+    
+    
+    <div class="module filtered" id="changelist">
+      <div class="changelist-form-container">
+        
+
+<div id="toolbar"><form id="changelist-search" method="get" role="search">
+<div><!-- DIV needed for valid HTML -->
+<label for="searchbar"><img src="/worldtoy-preview/static/admin/img/search.svg" alt="Search"></label>
+<input type="text" size="40" name="q" value="" id="searchbar">
+<input type="submit" value="검색">
+
+
+</div>
+
+</form></div>
+
+
+        
+
+        <form id="changelist-form" method="post" novalidate>
+        
+          <div><input type="hidden" name="form-TOTAL_FORMS" value="28" id="id_form-TOTAL_FORMS"><input type="hidden" name="form-INITIAL_FORMS" value="28" id="id_form-INITIAL_FORMS"><input type="hidden" name="form-MIN_NUM_FORMS" value="0" id="id_form-MIN_NUM_FORMS"><input type="hidden" name="form-MAX_NUM_FORMS" value="1000" id="id_form-MAX_NUM_FORMS"></div>
+        
+
+        
+          
+<div class="actions">
+  
+    
+    <label>액션: <select name="action" required>
+  <option value="" selected>---------</option>
+
+  <option value="delete_selected">선택된 게시글 을/를 삭제합니다.</option>
+
+</select></label><input type="hidden" name="select_across" value="0" class="select-across">
+    
+    
+    <button type="submit" class="button" title="선택한 액션을 실행합니다." name="index" value="0">실행</button>
+    
+    
+    
+        <span class="action-counter" data-actions-icnt="28">28 중 아무것도 선택되지 않았습니다.</span>
+        
+    
+    
+  
+</div>
+
+          
+
+<div class="hiddenfields">
+<input type="hidden" name="form-0-id" value="2" id="id_form-0-id"><input type="hidden" name="form-1-id" value="3" id="id_form-1-id"><input type="hidden" name="form-2-id" value="5" id="id_form-2-id"><input type="hidden" name="form-3-id" value="4" id="id_form-3-id"><input type="hidden" name="form-4-id" value="6" id="id_form-4-id"><input type="hidden" name="form-5-id" value="7" id="id_form-5-id"><input type="hidden" name="form-6-id" value="9" id="id_form-6-id"><input type="hidden" name="form-7-id" value="8" id="id_form-7-id"><input type="hidden" name="form-8-id" value="1" id="id_form-8-id"><input type="hidden" name="form-9-id" value="14" id="id_form-9-id"><input type="hidden" name="form-10-id" value="13" id="id_form-10-id"><input type="hidden" name="form-11-id" value="10" id="id_form-11-id"><input type="hidden" name="form-12-id" value="20" id="id_form-12-id"><input type="hidden" name="form-13-id" value="19" id="id_form-13-id"><input type="hidden" name="form-14-id" value="27" id="id_form-14-id"><input type="hidden" name="form-15-id" value="26" id="id_form-15-id"><input type="hidden" name="form-16-id" value="25" id="id_form-16-id"><input type="hidden" name="form-17-id" value="24" id="id_form-17-id"><input type="hidden" name="form-18-id" value="23" id="id_form-18-id"><input type="hidden" name="form-19-id" value="22" id="id_form-19-id"><input type="hidden" name="form-20-id" value="21" id="id_form-20-id"><input type="hidden" name="form-21-id" value="11" id="id_form-21-id"><input type="hidden" name="form-22-id" value="18" id="id_form-22-id"><input type="hidden" name="form-23-id" value="17" id="id_form-23-id"><input type="hidden" name="form-24-id" value="16" id="id_form-24-id"><input type="hidden" name="form-25-id" value="15" id="id_form-25-id"><input type="hidden" name="form-26-id" value="28" id="id_form-26-id"><input type="hidden" name="form-27-id" value="12" id="id_form-27-id">
+</div>
+
+
+<div class="results">
+<table id="result_list">
+<thead>
+<tr>
+
+<th scope="col" class="action-checkbox-column">
+   
+   <div class="text"><span><input type="checkbox" id="action-toggle" aria-label="작업에 대한 이 페이지의 모든 객체를 선택합니다."></span></div>
+   <div class="clear"></div>
+</th>
+<th scope="col" class="sortable column-title">
+   
+   <div class="text"><a data-off>제목</a></div>
+   <div class="clear"></div>
+</th>
+<th scope="col" class="sortable column-kind">
+   
+   <div class="text"><a data-off>종류</a></div>
+   <div class="clear"></div>
+</th>
+<th scope="col" class="sortable column-date sorted descending">
+   
+       <div class="sortoptions">
+         <a class="sortremove" data-off title="정렬에서 삭제"></a>
+         
+         <a data-off class="toggle descending" title="정렬 "></a>
+       </div>
+   
+   <div class="text"><a data-off>날짜</a></div>
+   <div class="clear"></div>
+</th>
+<th scope="col" class="sortable column-is_published">
+   
+   <div class="text"><a data-off>홈페이지에 표시</a></div>
+   <div class="clear"></div>
+</th>
+</tr>
+</thead>
+<tbody>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="2" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 명절 전 주문 폭주로 인한 제품 품절 안내"></td><th class="field-title"><a data-off>명절 전 주문 폭주로 인한 제품 품절 안내</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 9월 25일</td><td class="field-is_published"><input type="checkbox" name="form-0-is_published" id="id_form-0-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="3" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 파트너사분들께 발주 및 물품 거래 관련 사항 공지드립니다."></td><th class="field-title"><a data-off>파트너사분들께 발주 및 물품 거래 관련 사항 공지드립니다.</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 9월 3일</td><td class="field-is_published"><input type="checkbox" name="form-1-is_published" id="id_form-1-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="5" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 월드토이가 대한민국 동행세일에 참여했습니다!"></td><th class="field-title"><a data-off>월드토이가 대한민국 동행세일에 참여했습니다!</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 7월 16일</td><td class="field-is_published"><input type="checkbox" name="form-2-is_published" id="id_form-2-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="4" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 교통안전교육세트 리콜이행 관련 추가 사항 전달드립니다."></td><th class="field-title"><a data-off>교통안전교육세트 리콜이행 관련 추가 사항 전달드립니다.</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 7월 16일</td><td class="field-is_published"><input type="checkbox" name="form-3-is_published" id="id_form-3-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="6" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 도매 거래 희망 시 유선연락 먼저 부탁드립니다."></td><th class="field-title"><a data-off>도매 거래 희망 시 유선연락 먼저 부탁드립니다.</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 7월 6일</td><td class="field-is_published"><input type="checkbox" name="form-4-is_published" id="id_form-4-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="7" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - [월드토이] 리콜제품 판매중지 및 수리 협조요청 - 교통안전교육세트"></td><th class="field-title"><a data-off>[월드토이] 리콜제품 판매중지 및 수리 협조요청 - 교통안전교육세트</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 7월 1일</td><td class="field-is_published"><input type="checkbox" name="form-5-is_published" id="id_form-5-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="9" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 학교장터 어린이집 교구 물품 구매"></td><th class="field-title"><a data-off>학교장터 어린이집 교구 물품 구매</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 4월 28일</td><td class="field-is_published"><input type="checkbox" name="form-6-is_published" id="id_form-6-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="8" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 5월 연휴 휴무 안내"></td><th class="field-title"><a data-off>5월 연휴 휴무 안내</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 4월 28일</td><td class="field-is_published"><input type="checkbox" name="form-7-is_published" id="id_form-7-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="1" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 국공립, 병설 유치원 학교 예산 후불제 주문 안내"></td><th class="field-title"><a data-off>국공립, 병설 유치원 학교 예산 후불제 주문 안내</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 4월 28일</td><td class="field-is_published"><input type="checkbox" name="form-8-is_published" id="id_form-8-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="14" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - [도매단가표] 2020년도 2분기 도매 가이드가 전송"></td><th class="field-title"><a data-off>[도매단가표] 2020년도 2분기 도매 가이드가 전송</a></th><td class="field-kind">자주 묻는 질문</td><td class="field-date nowrap">2020년 3월 26일</td><td class="field-is_published"><input type="checkbox" name="form-9-is_published" id="id_form-9-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="13" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 위탁 배송 거래는 불가한가요?"></td><th class="field-title"><a data-off>위탁 배송 거래는 불가한가요?</a></th><td class="field-kind">자주 묻는 질문</td><td class="field-date nowrap">2020년 3월 26일</td><td class="field-is_published"><input type="checkbox" name="form-10-is_published" id="id_form-10-is_published"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="10" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 딱지치기 리뉴얼 및 팽이치기놀이 출시 안내드립니다~"></td><th class="field-title"><a data-off>딱지치기 리뉴얼 및 팽이치기놀이 출시 안내드립니다~</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2020년 3월 20일</td><td class="field-is_published"><input type="checkbox" name="form-11-is_published" id="id_form-11-is_published"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="20" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 2018 캐릭터 라이선싱 페어"></td><th class="field-title"><a data-off>2018 캐릭터 라이선싱 페어</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2018년 7월 24일</td><td class="field-is_published"><input type="checkbox" name="form-12-is_published" id="id_form-12-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="19" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 2018 캐릭터 라이선싱 페어"></td><th class="field-title"><a data-off>2018 캐릭터 라이선싱 페어</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2018년 7월 24일</td><td class="field-is_published"><input type="checkbox" name="form-13-is_published" id="id_form-13-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="27" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 2014 국제유아전람회 - 코엑스"></td><th class="field-title"><a data-off>2014 국제유아전람회 - 코엑스</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-14-is_published" id="id_form-14-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="26" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 2015 국제유아전람회 - 코엑스"></td><th class="field-title"><a data-off>2015 국제유아전람회 - 코엑스</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-15-is_published" id="id_form-15-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="25" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 제18회 북경국제완구아동용품박람회"></td><th class="field-title"><a data-off>제18회 북경국제완구아동용품박람회</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-16-is_published" id="id_form-16-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="24" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 제18회 상해국제완구아동용품박람회"></td><th class="field-title"><a data-off>제18회 상해국제완구아동용품박람회</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-17-is_published" id="id_form-17-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="23" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 제18회 북경국제완구아동용품박람회"></td><th class="field-title"><a data-off>제18회 북경국제완구아동용품박람회</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-18-is_published" id="id_form-18-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="22" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 제18회 광주국제완구아동용품박람회"></td><th class="field-title"><a data-off>제18회 광주국제완구아동용품박람회</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-19-is_published" id="id_form-19-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="21" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 제18회 광주국제완구아동용품박람회"></td><th class="field-title"><a data-off>제18회 광주국제완구아동용품박람회</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-20-is_published" id="id_form-20-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="11" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신제품안내 - 실사시리즈 헝겊인형 3종 출시"></td><th class="field-title"><a data-off>신제품안내 - 실사시리즈 헝겊인형 3종 출시</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2016년 9월 12일</td><td class="field-is_published"><input type="checkbox" name="form-21-is_published" id="id_form-21-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="18" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 월드토이 홈페이지내에서 온라인 구매를 하고 싶은데 어떻게 하나요?"></td><th class="field-title"><a data-off>월드토이 홈페이지내에서 온라인 구매를 하고 싶은데 어떻게 하나요?</a></th><td class="field-kind">자주 묻는 질문</td><td class="field-date nowrap">2014년 11월 26일</td><td class="field-is_published"><input type="checkbox" name="form-22-is_published" id="id_form-22-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="17" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 대리점 지사 계약을 하여 월드토이 제품을 판매하고 싶습니다."></td><th class="field-title"><a data-off>대리점 지사 계약을 하여 월드토이 제품을 판매하고 싶습니다.</a></th><td class="field-kind">자주 묻는 질문</td><td class="field-date nowrap">2014년 11월 26일</td><td class="field-is_published"><input type="checkbox" name="form-23-is_published" id="id_form-23-is_published"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="16" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 회원정보를 고치려고 하는데 어디서 하나요?"></td><th class="field-title"><a data-off>회원정보를 고치려고 하는데 어디서 하나요?</a></th><td class="field-kind">자주 묻는 질문</td><td class="field-date nowrap">2014년 11월 26일</td><td class="field-is_published"><input type="checkbox" name="form-24-is_published" id="id_form-24-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="15" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 견적요청 팩스신청서를 다운받을 수 있나요?"></td><th class="field-title"><a data-off>견적요청 팩스신청서를 다운받을 수 있나요?</a></th><td class="field-kind">자주 묻는 질문</td><td class="field-date nowrap">2014년 11월 26일</td><td class="field-is_published"><input type="checkbox" name="form-25-is_published" id="id_form-25-is_published"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="28" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 2014 국제유아전람회 - 코엑스"></td><th class="field-title"><a data-off>2014 국제유아전람회 - 코엑스</a></th><td class="field-kind">전시·행사</td><td class="field-date nowrap">2014년 9월 25일</td><td class="field-is_published"><input type="checkbox" name="form-26-is_published" id="id_form-26-is_published" checked></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="12" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 홈페이지가 새롭게~ 새롭게~ 새단장했습니다!"></td><th class="field-title"><a data-off>홈페이지가 새롭게~ 새롭게~ 새단장했습니다!</a></th><td class="field-kind">공지</td><td class="field-date nowrap">2014년 9월 17일</td><td class="field-is_published"><input type="checkbox" name="form-27-is_published" id="id_form-27-is_published" checked></td></tr>
+
+</tbody>
+</table>
+</div>
+
+
+          
+        
+        
+
+<p class="paginator">
+
+28 게시글
+
+<input type="submit" name="_save" class="default" value="저장">
+</p>
+
+        </form>
+      </div>
+      
+        
+          <nav id="changelist-filter" aria-labelledby="changelist-filter-header">
+            <h2 id="changelist-filter-header">필터</h2>
+            <div id="changelist-filter-extra-actions">
+              <h3>
+                <a data-off class="viewlink">개수 표시</a>
+              </h3>
+              
+            </div>
+            <details data-filter-title="종류" open><summary>종류</summary>
+<ul><li class="selected"><a data-off>모두</a></li><li><a data-off>공지</a></li><li><a data-off>자주 묻는 질문</a></li><li><a data-off>전시·행사</a></li></ul></details>
+<details data-filter-title="홈페이지에 표시" open><summary>홈페이지에 표시</summary>
+<ul><li class="selected"><a data-off>모두</a></li><li><a data-off>예</a></li><li><a data-off>아니오</a></li></ul></details>
+
+          </nav>
+        
+      
+    </div>
+  </div>
+
+          
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"/></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"/></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/></symbol>
+</svg>
+<!-- END SVGs -->
+
+<script src="/worldtoy-preview/static/demo.js"></script></body>
+</html>

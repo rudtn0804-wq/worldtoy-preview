@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+
+<html lang="ko-kr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>변경할 제품 분류 선택 | 월드토이 관리자</title>
+<link rel="stylesheet" href="/worldtoy-preview/static/admin/css/base.css">
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/dark_mode.css">
+  <script src="/worldtoy-preview/static/admin/js/theme.js"></script>
+
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/nav_sidebar.css">
+  <script src="/worldtoy-preview/static/admin/js/nav_sidebar.js" defer></script>
+
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/shop/admin.css">
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/changelists.css">
+  
+    <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/forms.css">
+  
+  
+    <script src="/worldtoy-preview/admin/jsi18n.js"></script>
+  
+  
+  
+
+
+
+
+<script src="/worldtoy-preview/static/admin/js/vendor/jquery/jquery.js"></script>
+<script src="/worldtoy-preview/static/admin/js/jquery.init.js"></script>
+<script src="/worldtoy-preview/static/admin/js/core.js"></script>
+<script src="/worldtoy-preview/static/admin/js/admin/RelatedObjectLookups.js"></script>
+<script src="/worldtoy-preview/static/admin/js/actions.js"></script>
+<script src="/worldtoy-preview/static/admin/js/urlify.js"></script>
+<script src="/worldtoy-preview/static/admin/js/prepopulate.js"></script>
+<script src="/worldtoy-preview/static/admin/js/vendor/xregexp/xregexp.js"></script>
+<script src="/worldtoy-preview/static/admin/js/filters.js" defer></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/responsive.css">
+    
+
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+
+<body class=" app-shop model-category change-list"
+  data-admin-utc-offset="32400"><p class="demo-note">예시 화면입니다. 거래처, 문의, 매출은 모두 가짜 자료이며 저장과 발송은 되지 않습니다. <a href="/worldtoy-preview/">홈페이지 보기</a></p>
+<a href="#content-start" class="skip-to-content-link">메인 콘텐츠로 이동</a>
+<!-- Container -->
+<div id="container">
+
+    
+    <!-- Header -->
+    
+      <header id="header">
+        <div id="branding">
+        <div id="site-name"><a href="/worldtoy-preview/admin/">월드토이 관리자</a></div>
+        </div>
+        
+        
+        <div id="user-tools">
+            
+                환영합니다,
+                <strong>예시 관리자</strong>.
+            
+            
+                
+                    <a href="/worldtoy-preview/">사이트 보기</a> /
+                
+                
+                    
+                    
+                
+                
+                <form id="logout-form" method="post" >
+                    
+                    <button type="submit">로그아웃</button>
+                </form>
+                
+<button class="theme-toggle">
+  <span class="visually-hidden theme-label-when-auto">테마 토글 (현재 테마:자동)</span>
+  <span class="visually-hidden theme-label-when-light">테마 토글 (현재 테마: 밝음)</span>
+  <span class="visually-hidden theme-label-when-dark">테마 토글 (현재 테마: 어두움)</span>
+  <svg aria-hidden="true" class="theme-icon-when-auto">
+    <use xlink:href="#icon-auto" />
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-dark">
+    <use xlink:href="#icon-moon" />
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-light">
+    <use xlink:href="#icon-sun" />
+  </svg>
+</button>
+
+            
+        </div>
+        
+        
+        
+      </header>
+    
+    <!-- END Header -->
+    <nav class="tabs" aria-label="빠른 메뉴"><a href="/worldtoy-preview/admin/">첫 화면</a><a href="/worldtoy-preview/admin/shop/inquiry/">문의</a><a href="/worldtoy-preview/admin/shop/order/">견적·주문</a><a href="/worldtoy-preview/admin/shop/customer/">거래처</a><a href="/worldtoy-preview/admin/shop/companydoc/">보낼 서류</a><a href="/worldtoy-preview/admin/sales/">매출 현황</a><a href="/worldtoy-preview/admin/shop/product/">제품</a><a href="/worldtoy-preview/admin/shop/stockentry/">재고 기록</a><a href="/worldtoy-preview/admin/shop/category/" aria-current="page">제품 분류</a><a href="/worldtoy-preview/admin/shop/slide/">메인 슬라이드</a><a href="/worldtoy-preview/admin/shop/post/">공지·게시글</a><a href="/worldtoy-preview/admin/shop/siteinfo/">회사 정보</a><a href="/worldtoy-preview/admin/shop/user/">회원·직원 계정</a><a href="/worldtoy-preview/admin/papers/">법정 서류·서명</a><a href="/worldtoy-preview/admin/shop/accesslog/">개인정보 접속기록</a><a href="/worldtoy-preview/admin/help/">사용 설명서</a></nav>
+      <nav aria-label="사용자 위치">
+        
+<div class="breadcrumbs">
+<a href="/worldtoy-preview/admin/">홈</a>
+&rsaquo; <a data-off>월드토이</a>
+&rsaquo; 제품 분류
+</div>
+
+      </nav>
+    
+    
+
+    <div class="main" id="main">
+      
+        
+          
+<button class="sticky toggle-nav-sidebar" id="toggle-nav-sidebar" aria-label="토글 메뉴"></button>
+<nav class="sticky" id="nav-sidebar" aria-label="사이드바">
+  <input type="search" id="nav-filter"
+         placeholder="필터에 타이핑 시작..."
+         aria-label="탐색 항목 필터링">
+  
+
+
+  
+    <div class="app-menu0 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/inquiry/" class="section" title="거래 관리 애플리케이션의 모델">거래 관리</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-inquiry">
+              <th scope="row" id="menu0-inquiry">
+                
+                  <a href="/worldtoy-preview/admin/shop/inquiry/">문의</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-order">
+              <th scope="row" id="menu0-order">
+                
+                  <a href="/worldtoy-preview/admin/shop/order/">견적·주문</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/order/add/" class="addlink" aria-describedby="menu0-order">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-customer">
+              <th scope="row" id="menu0-customer">
+                
+                  <a href="/worldtoy-preview/admin/shop/customer/">거래처</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/customer/add/" class="addlink" aria-describedby="menu0-customer">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-companydoc">
+              <th scope="row" id="menu0-companydoc">
+                
+                  <a href="/worldtoy-preview/admin/shop/companydoc/">보낼 서류</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/companydoc/add/" class="addlink" aria-describedby="menu0-companydoc">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-sales">
+              <th scope="row" id="menu0-sales">
+                
+                  <a href="/worldtoy-preview/admin/sales/">매출 현황</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu1 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/product/" class="section" title="제품 관리 애플리케이션의 모델">제품 관리</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-product">
+              <th scope="row" id="menu1-product">
+                
+                  <a href="/worldtoy-preview/admin/shop/product/">제품</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/product/add/" class="addlink" aria-describedby="menu1-product">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-stockentry">
+              <th scope="row" id="menu1-stockentry">
+                
+                  <a href="/worldtoy-preview/admin/shop/stockentry/">재고 기록</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/stockentry/add/" class="addlink" aria-describedby="menu1-stockentry">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-category current-model">
+              <th scope="row" id="menu1-category">
+                
+                  <a href="/worldtoy-preview/admin/shop/category/" aria-current="page">제품 분류</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/category/add/" class="addlink" aria-describedby="menu1-category">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu2 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/slide/" class="section" title="홈페이지 애플리케이션의 모델">홈페이지</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-slide">
+              <th scope="row" id="menu2-slide">
+                
+                  <a href="/worldtoy-preview/admin/shop/slide/">메인 슬라이드</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/slide/add/" class="addlink" aria-describedby="menu2-slide">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-post">
+              <th scope="row" id="menu2-post">
+                
+                  <a href="/worldtoy-preview/admin/shop/post/">공지·게시글</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/post/add/" class="addlink" aria-describedby="menu2-post">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-siteinfo">
+              <th scope="row" id="menu2-siteinfo">
+                
+                  <a href="/worldtoy-preview/admin/shop/siteinfo/">회사 정보</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu3 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/user/" class="section" title="회원·보안 애플리케이션의 모델">회원·보안</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-user">
+              <th scope="row" id="menu3-user">
+                
+                  <a href="/worldtoy-preview/admin/shop/user/">회원·직원 계정</a>
+                
+              </th>
+
+              
+                <td><a data-off class="addlink" aria-describedby="menu3-user">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-papers">
+              <th scope="row" id="menu3-papers">
+                
+                  <a href="/worldtoy-preview/admin/papers/">법정 서류·서명</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-accesslog">
+              <th scope="row" id="menu3-accesslog">
+                
+                  <a href="/worldtoy-preview/admin/shop/accesslog/">개인정보 접속기록</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-help">
+              <th scope="row" id="menu3-help">
+                
+                  <a href="/worldtoy-preview/admin/help/">사용 설명서</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+
+
+</nav>
+
+        
+      
+      <main id="content-start" class="content" tabindex="-1">
+        
+          
+        
+        <!-- Content -->
+        <div id="content" class="">
+          
+          <h1>제품 분류</h1>
+
+          
+          
+  <div id="content-main">
+    
+        <ul class="object-tools">
+          
+            
+
+
+  
+  <li>
+    
+    <a href="/worldtoy-preview/admin/shop/category/add/" class="addlink">
+      제품 분류 추가
+    </a>
+  </li>
+  
+
+
+          
+        </ul>
+    
+    
+    <div class="module" id="changelist">
+      <div class="changelist-form-container">
+        
+
+<div id="toolbar"><form id="changelist-search" method="get" role="search">
+<div><!-- DIV needed for valid HTML -->
+<label for="searchbar"><img src="/worldtoy-preview/static/admin/img/search.svg" alt="Search"></label>
+<input type="text" size="40" name="q" value="" id="searchbar">
+<input type="submit" value="검색">
+
+
+</div>
+
+</form></div>
+
+
+        
+
+        <form id="changelist-form" method="post" novalidate>
+        
+          <div><input type="hidden" name="form-TOTAL_FORMS" value="79" id="id_form-TOTAL_FORMS"><input type="hidden" name="form-INITIAL_FORMS" value="79" id="id_form-INITIAL_FORMS"><input type="hidden" name="form-MIN_NUM_FORMS" value="0" id="id_form-MIN_NUM_FORMS"><input type="hidden" name="form-MAX_NUM_FORMS" value="1000" id="id_form-MAX_NUM_FORMS"></div>
+        
+
+        
+          
+<div class="actions">
+  
+    
+    <label>액션: <select name="action" required>
+  <option value="" selected>---------</option>
+
+  <option value="delete_selected">선택된 제품 분류 을/를 삭제합니다.</option>
+
+</select></label><input type="hidden" name="select_across" value="0" class="select-across">
+    
+    
+    <button type="submit" class="button" title="선택한 액션을 실행합니다." name="index" value="0">실행</button>
+    
+    
+    
+        <span class="action-counter" data-actions-icnt="79">79 중 아무것도 선택되지 않았습니다.</span>
+        
+    
+    
+  
+</div>
+
+          
+
+<div class="hiddenfields">
+<input type="hidden" name="form-0-id" value="120" id="id_form-0-id"><input type="hidden" name="form-1-id" value="26" id="id_form-1-id"><input type="hidden" name="form-2-id" value="122" id="id_form-2-id"><input type="hidden" name="form-3-id" value="131" id="id_form-3-id"><input type="hidden" name="form-4-id" value="24" id="id_form-4-id"><input type="hidden" name="form-5-id" value="25" id="id_form-5-id"><input type="hidden" name="form-6-id" value="56" id="id_form-6-id"><input type="hidden" name="form-7-id" value="27" id="id_form-7-id"><input type="hidden" name="form-8-id" value="28" id="id_form-8-id"><input type="hidden" name="form-9-id" value="62" id="id_form-9-id"><input type="hidden" name="form-10-id" value="68" id="id_form-10-id"><input type="hidden" name="form-11-id" value="29" id="id_form-11-id"><input type="hidden" name="form-12-id" value="30" id="id_form-12-id"><input type="hidden" name="form-13-id" value="31" id="id_form-13-id"><input type="hidden" name="form-14-id" value="32" id="id_form-14-id"><input type="hidden" name="form-15-id" value="33" id="id_form-15-id"><input type="hidden" name="form-16-id" value="34" id="id_form-16-id"><input type="hidden" name="form-17-id" value="35" id="id_form-17-id"><input type="hidden" name="form-18-id" value="43" id="id_form-18-id"><input type="hidden" name="form-19-id" value="44" id="id_form-19-id"><input type="hidden" name="form-20-id" value="45" id="id_form-20-id"><input type="hidden" name="form-21-id" value="46" id="id_form-21-id"><input type="hidden" name="form-22-id" value="48" id="id_form-22-id"><input type="hidden" name="form-23-id" value="49" id="id_form-23-id"><input type="hidden" name="form-24-id" value="51" id="id_form-24-id"><input type="hidden" name="form-25-id" value="52" id="id_form-25-id"><input type="hidden" name="form-26-id" value="53" id="id_form-26-id"><input type="hidden" name="form-27-id" value="54" id="id_form-27-id"><input type="hidden" name="form-28-id" value="55" id="id_form-28-id"><input type="hidden" name="form-29-id" value="57" id="id_form-29-id"><input type="hidden" name="form-30-id" value="59" id="id_form-30-id"><input type="hidden" name="form-31-id" value="60" id="id_form-31-id"><input type="hidden" name="form-32-id" value="63" id="id_form-32-id"><input type="hidden" name="form-33-id" value="64" id="id_form-33-id"><input type="hidden" name="form-34-id" value="65" id="id_form-34-id"><input type="hidden" name="form-35-id" value="73" id="id_form-35-id"><input type="hidden" name="form-36-id" value="87" id="id_form-36-id"><input type="hidden" name="form-37-id" value="88" id="id_form-37-id"><input type="hidden" name="form-38-id" value="90" id="id_form-38-id"><input type="hidden" name="form-39-id" value="99" id="id_form-39-id"><input type="hidden" name="form-40-id" value="101" id="id_form-40-id"><input type="hidden" name="form-41-id" value="103" id="id_form-41-id"><input type="hidden" name="form-42-id" value="114" id="id_form-42-id"><input type="hidden" name="form-43-id" value="121" id="id_form-43-id"><input type="hidden" name="form-44-id" value="123" id="id_form-44-id"><input type="hidden" name="form-45-id" value="124" id="id_form-45-id"><input type="hidden" name="form-46-id" value="127" id="id_form-46-id"><input type="hidden" name="form-47-id" value="128" id="id_form-47-id"><input type="hidden" name="form-48-id" value="129" id="id_form-48-id"><input type="hidden" name="form-49-id" value="132" id="id_form-49-id"><input type="hidden" name="form-50-id" value="133" id="id_form-50-id"><input type="hidden" name="form-51-id" value="134" id="id_form-51-id"><input type="hidden" name="form-52-id" value="135" id="id_form-52-id"><input type="hidden" name="form-53-id" value="136" id="id_form-53-id"><input type="hidden" name="form-54-id" value="137" id="id_form-54-id"><input type="hidden" name="form-55-id" value="138" id="id_form-55-id"><input type="hidden" name="form-56-id" value="139" id="id_form-56-id"><input type="hidden" name="form-57-id" value="140" id="id_form-57-id"><input type="hidden" name="form-58-id" value="141" id="id_form-58-id"><input type="hidden" name="form-59-id" value="142" id="id_form-59-id"><input type="hidden" name="form-60-id" value="147" id="id_form-60-id"><input type="hidden" name="form-61-id" value="155" id="id_form-61-id"><input type="hidden" name="form-62-id" value="156" id="id_form-62-id"><input type="hidden" name="form-63-id" value="157" id="id_form-63-id"><input type="hidden" name="form-64-id" value="158" id="id_form-64-id"><input type="hidden" name="form-65-id" value="159" id="id_form-65-id"><input type="hidden" name="form-66-id" value="160" id="id_form-66-id"><input type="hidden" name="form-67-id" value="161" id="id_form-67-id"><input type="hidden" name="form-68-id" value="163" id="id_form-68-id"><input type="hidden" name="form-69-id" value="166" id="id_form-69-id"><input type="hidden" name="form-70-id" value="167" id="id_form-70-id"><input type="hidden" name="form-71-id" value="169" id="id_form-71-id"><input type="hidden" name="form-72-id" value="170" id="id_form-72-id"><input type="hidden" name="form-73-id" value="173" id="id_form-73-id"><input type="hidden" name="form-74-id" value="174" id="id_form-74-id"><input type="hidden" name="form-75-id" value="176" id="id_form-75-id"><input type="hidden" name="form-76-id" value="178" id="id_form-76-id"><input type="hidden" name="form-77-id" value="179" id="id_form-77-id"><input type="hidden" name="form-78-id" value="182" id="id_form-78-id">
+</div>
+
+
+<div class="results">
+<table id="result_list">
+<thead>
+<tr>
+
+<th scope="col" class="action-checkbox-column">
+   
+   <div class="text"><span><input type="checkbox" id="action-toggle" aria-label="작업에 대한 이 페이지의 모든 객체를 선택합니다."></span></div>
+   <div class="clear"></div>
+</th>
+<th scope="col" class="sortable column-__str__">
+   
+   <div class="text"><a data-off>제품 분류</a></div>
+   <div class="clear"></div>
+</th>
+<th scope="col" class="sortable column-order sorted ascending">
+   
+       <div class="sortoptions">
+         <a class="sortremove" data-off title="정렬에서 삭제"></a>
+         
+         <a data-off class="toggle ascending" title="정렬 "></a>
+       </div>
+   
+   <div class="text"><a data-off>순서</a></div>
+   <div class="clear"></div>
+</th>
+</tr>
+</thead>
+<tbody>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="120" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 최신제품"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/120/change/">최신제품</a></th><td class="field-order"><input type="number" name="form-0-order" value="1" class="vIntegerField" min="0" id="id_form-0-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="26" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/26/change/">헝겊인형</a></th><td class="field-order"><input type="number" name="form-1-order" value="2" class="vIntegerField" min="0" id="id_form-1-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="122" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/122/change/">손인형극장</a></th><td class="field-order"><input type="number" name="form-2-order" value="3" class="vIntegerField" min="0" id="id_form-2-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="131" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 안전교육"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/131/change/">안전교육</a></th><td class="field-order"><input type="number" name="form-3-order" value="4" class="vIntegerField" min="0" id="id_form-3-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="24" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/24/change/">놀이매트</a></th><td class="field-order"><input type="number" name="form-4-order" value="5" class="vIntegerField" min="0" id="id_form-4-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="25" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/25/change/">민속놀이</a></th><td class="field-order"><input type="number" name="form-5-order" value="6" class="vIntegerField" min="0" id="id_form-5-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="56" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/56/change/">신체발달</a></th><td class="field-order"><input type="number" name="form-6-order" value="7" class="vIntegerField" min="0" id="id_form-6-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="27" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 블록퍼즐"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/27/change/">블록퍼즐</a></th><td class="field-order"><input type="number" name="form-7-order" value="8" class="vIntegerField" min="0" id="id_form-7-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="28" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 소꿉놀이"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/28/change/">소꿉놀이</a></th><td class="field-order"><input type="number" name="form-8-order" value="9" class="vIntegerField" min="0" id="id_form-8-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="62" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 공간수납"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/62/change/">공간수납</a></th><td class="field-order"><input type="number" name="form-9-order" value="10" class="vIntegerField" min="0" id="id_form-9-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="68" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/68/change/">OEM제작</a></th><td class="field-order"><input type="number" name="form-10-order" value="11" class="vIntegerField" min="0" id="id_form-10-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="29" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트 &gt; 5종자동차놀이매트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/29/change/">놀이매트 &gt; 5종자동차놀이매트</a></th><td class="field-order"><input type="number" name="form-11-order" value="50" class="vIntegerField" min="0" id="id_form-11-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="30" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트 &gt; 6종자동차세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/30/change/">놀이매트 &gt; 6종자동차세트</a></th><td class="field-order"><input type="number" name="form-12-order" value="50" class="vIntegerField" min="0" id="id_form-12-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="31" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트 &gt; 자동차길매트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/31/change/">놀이매트 &gt; 자동차길매트</a></th><td class="field-order"><input type="number" name="form-13-order" value="50" class="vIntegerField" min="0" id="id_form-13-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="32" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 대형윷놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/32/change/">민속놀이 &gt; 민속 대형윷놀이세트</a></th><td class="field-order"><input type="number" name="form-14-order" value="50" class="vIntegerField" min="0" id="id_form-14-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="33" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 중형윷놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/33/change/">민속놀이 &gt; 민속 중형윷놀이세트</a></th><td class="field-order"><input type="number" name="form-15-order" value="50" class="vIntegerField" min="0" id="id_form-15-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="34" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 블록퍼즐 &gt; 주사위퍼즐세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/34/change/">블록퍼즐 &gt; 주사위퍼즐세트</a></th><td class="field-order"><input type="number" name="form-16-order" value="50" class="vIntegerField" min="0" id="id_form-16-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="35" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 블록퍼즐 &gt; 동물자석퍼즐세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/35/change/">블록퍼즐 &gt; 동물자석퍼즐세트</a></th><td class="field-order"><input type="number" name="form-17-order" value="50" class="vIntegerField" min="0" id="id_form-17-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="43" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트 &gt; 낚시놀이매트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/43/change/">놀이매트 &gt; 낚시놀이매트</a></th><td class="field-order"><input type="number" name="form-18-order" value="50" class="vIntegerField" min="0" id="id_form-18-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="44" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속투호놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/44/change/">민속놀이 &gt; 민속투호놀이세트</a></th><td class="field-order"><input type="number" name="form-19-order" value="50" class="vIntegerField" min="0" id="id_form-19-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="45" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속투호화살세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/45/change/">민속놀이 &gt; 민속투호화살세트</a></th><td class="field-order"><input type="number" name="form-20-order" value="50" class="vIntegerField" min="0" id="id_form-20-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="46" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 직업손인형세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/46/change/">손인형극장 &gt; 직업손인형세트</a></th><td class="field-order"><input type="number" name="form-21-order" value="50" class="vIntegerField" min="0" id="id_form-21-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="48" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 세계손인형세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/48/change/">손인형극장 &gt; 세계손인형세트</a></th><td class="field-order"><input type="number" name="form-22-order" value="50" class="vIntegerField" min="0" id="id_form-22-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="49" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 성교육인형세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/49/change/">헝겊인형 &gt; 성교육인형세트</a></th><td class="field-order"><input type="number" name="form-23-order" value="50" class="vIntegerField" min="0" id="id_form-23-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="51" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 블록퍼즐 &gt; 벽돌블록세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/51/change/">블록퍼즐 &gt; 벽돌블록세트</a></th><td class="field-order"><input type="number" name="form-24-order" value="50" class="vIntegerField" min="0" id="id_form-24-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="52" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 블록퍼즐 &gt; 칼라블록세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/52/change/">블록퍼즐 &gt; 칼라블록세트</a></th><td class="field-order"><input type="number" name="form-25-order" value="50" class="vIntegerField" min="0" id="id_form-25-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="53" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 소꿉놀이 &gt; 헝겊그릇세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/53/change/">소꿉놀이 &gt; 헝겊그릇세트</a></th><td class="field-order"><input type="number" name="form-26-order" value="50" class="vIntegerField" min="0" id="id_form-26-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="54" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 소꿉놀이 &gt; 간식놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/54/change/">소꿉놀이 &gt; 간식놀이세트</a></th><td class="field-order"><input type="number" name="form-27-order" value="50" class="vIntegerField" min="0" id="id_form-27-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="55" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 소꿉놀이 &gt; 과일야채세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/55/change/">소꿉놀이 &gt; 과일야채세트</a></th><td class="field-order"><input type="number" name="form-28-order" value="50" class="vIntegerField" min="0" id="id_form-28-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="57" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 스노우볼세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/57/change/">신체발달 &gt; 스노우볼세트</a></th><td class="field-order"><input type="number" name="form-29-order" value="50" class="vIntegerField" min="0" id="id_form-29-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="59" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 샌드백세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/59/change/">신체발달 &gt; 샌드백세트</a></th><td class="field-order"><input type="number" name="form-30-order" value="50" class="vIntegerField" min="0" id="id_form-30-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="60" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 대형링걸이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/60/change/">신체발달 &gt; 대형링걸이세트</a></th><td class="field-order"><input type="number" name="form-31-order" value="50" class="vIntegerField" min="0" id="id_form-31-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="63" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 공간수납 &gt; 수납벽걸이大"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/63/change/">공간수납 &gt; 수납벽걸이大</a></th><td class="field-order"><input type="number" name="form-32-order" value="50" class="vIntegerField" min="0" id="id_form-32-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="64" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 공간수납 &gt; 수납벽걸이中"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/64/change/">공간수납 &gt; 수납벽걸이中</a></th><td class="field-order"><input type="number" name="form-33-order" value="50" class="vIntegerField" min="0" id="id_form-33-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="65" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 학습체험의상"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/65/change/">OEM제작 &gt; 학습체험의상</a></th><td class="field-order"><input type="number" name="form-34-order" value="50" class="vIntegerField" min="0" id="id_form-34-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="73" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 가방 &amp; 보조가방"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/73/change/">OEM제작 &gt; 가방 &amp; 보조가방</a></th><td class="field-order"><input type="number" name="form-35-order" value="50" class="vIntegerField" min="0" id="id_form-35-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="87" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 주사위놀이"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/87/change/">OEM제작 &gt; 주사위놀이</a></th><td class="field-order"><input type="number" name="form-36-order" value="50" class="vIntegerField" min="0" id="id_form-36-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="88" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 기능성 볼 &amp; 공놀이"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/88/change/">OEM제작 &gt; 기능성 볼 &amp; 공놀이</a></th><td class="field-order"><input type="number" name="form-37-order" value="50" class="vIntegerField" min="0" id="id_form-37-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="90" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 동물삑삑이인형"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/90/change/">헝겊인형 &gt; 동물삑삑이인형</a></th><td class="field-order"><input type="number" name="form-38-order" value="50" class="vIntegerField" min="0" id="id_form-38-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="99" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 헝겊동물인형"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/99/change/">OEM제작 &gt; 헝겊동물인형</a></th><td class="field-order"><input type="number" name="form-39-order" value="50" class="vIntegerField" min="0" id="id_form-39-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="101" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 야구놀이 &amp; 안전다트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/101/change/">OEM제작 &gt; 야구놀이 &amp; 안전다트</a></th><td class="field-order"><input type="number" name="form-40-order" value="50" class="vIntegerField" min="0" id="id_form-40-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="103" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 공간생활소품"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/103/change/">OEM제작 &gt; 공간생활소품</a></th><td class="field-order"><input type="number" name="form-41-order" value="50" class="vIntegerField" min="0" id="id_form-41-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="114" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 기타 제작상품"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/114/change/">OEM제작 &gt; 기타 제작상품</a></th><td class="field-order"><input type="number" name="form-42-order" value="50" class="vIntegerField" min="0" id="id_form-42-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="121" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 치카치카양치놀이"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/121/change/">손인형극장 &gt; 치카치카양치놀이</a></th><td class="field-order"><input type="number" name="form-43-order" value="50" class="vIntegerField" min="0" id="id_form-43-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="123" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 헝겊주사위&amp;무지개공"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/123/change/">신체발달 &gt; 헝겊주사위&amp;무지개공</a></th><td class="field-order"><input type="number" name="form-44-order" value="50" class="vIntegerField" min="0" id="id_form-44-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="124" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 안전교육 &gt; 소방안전 소화기"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/124/change/">안전교육 &gt; 소방안전 소화기</a></th><td class="field-order"><input type="number" name="form-45-order" value="50" class="vIntegerField" min="0" id="id_form-45-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="127" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 실사동물가축20종세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/127/change/">헝겊인형 &gt; 실사동물가축20종세트</a></th><td class="field-order"><input type="number" name="form-46-order" value="50" class="vIntegerField" min="0" id="id_form-46-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="128" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 실사해양생물20종세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/128/change/">헝겊인형 &gt; 실사해양생물20종세트</a></th><td class="field-order"><input type="number" name="form-47-order" value="50" class="vIntegerField" min="0" id="id_form-47-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="129" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 실사공룡탐험20종세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/129/change/">헝겊인형 &gt; 실사공룡탐험20종세트</a></th><td class="field-order"><input type="number" name="form-48-order" value="50" class="vIntegerField" min="0" id="id_form-48-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="132" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 가축농장손인형8종세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/132/change/">손인형극장 &gt; 가축농장손인형8종세트</a></th><td class="field-order"><input type="number" name="form-49-order" value="50" class="vIntegerField" min="0" id="id_form-49-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="133" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 공룡다트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/133/change/">신체발달 &gt; 공룡다트</a></th><td class="field-order"><input type="number" name="form-50-order" value="50" class="vIntegerField" min="0" id="id_form-50-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="134" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 손가락인형-동물5종"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/134/change/">손인형극장 &gt; 손가락인형-동물5종</a></th><td class="field-order"><input type="number" name="form-51-order" value="50" class="vIntegerField" min="0" id="id_form-51-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="135" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 손가락인형-가축5종"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/135/change/">손인형극장 &gt; 손가락인형-가축5종</a></th><td class="field-order"><input type="number" name="form-52-order" value="50" class="vIntegerField" min="0" id="id_form-52-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="136" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 손인형극장 &gt; 손가락인형-가족6종"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/136/change/">손인형극장 &gt; 손가락인형-가족6종</a></th><td class="field-order"><input type="number" name="form-53-order" value="50" class="vIntegerField" min="0" id="id_form-53-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="137" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 치카치카양치놀이(손인형공용)"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/137/change/">헝겊인형 &gt; 치카치카양치놀이(손인형공용)</a></th><td class="field-order"><input type="number" name="form-54-order" value="50" class="vIntegerField" min="0" id="id_form-54-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="138" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 헝겊인형 &gt; 가축농장8종(손인형공용)"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/138/change/">헝겊인형 &gt; 가축농장8종(손인형공용)</a></th><td class="field-order"><input type="number" name="form-55-order" value="50" class="vIntegerField" min="0" id="id_form-55-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="139" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - OEM제작 &gt; 캐릭터·팬덤아이돌인형"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/139/change/">OEM제작 &gt; 캐릭터·팬덤아이돌인형</a></th><td class="field-order"><input type="number" name="form-56-order" value="50" class="vIntegerField" min="0" id="id_form-56-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="140" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 안전교육 &gt; 교통안전놀이5종세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/140/change/">안전교육 &gt; 교통안전놀이5종세트</a></th><td class="field-order"><input type="number" name="form-57-order" value="50" class="vIntegerField" min="0" id="id_form-57-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="141" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 버나돌리기세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/141/change/">민속놀이 &gt; 민속 버나돌리기세트</a></th><td class="field-order"><input type="number" name="form-58-order" value="50" class="vIntegerField" min="0" id="id_form-58-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="142" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속딱지놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/142/change/">민속놀이 &gt; 민속딱지놀이세트</a></th><td class="field-order"><input type="number" name="form-59-order" value="50" class="vIntegerField" min="0" id="id_form-59-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="147" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속사방치기놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/147/change/">민속놀이 &gt; 민속사방치기놀이세트</a></th><td class="field-order"><input type="number" name="form-60-order" value="50" class="vIntegerField" min="0" id="id_form-60-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="155" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 팽이치기 놀이 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/155/change/">민속놀이 &gt; 민속 팽이치기 놀이 세트</a></th><td class="field-order"><input type="number" name="form-61-order" value="50" class="vIntegerField" min="0" id="id_form-61-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="156" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 오재미 놀이 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/156/change/">민속놀이 &gt; 민속 오재미 놀이 세트</a></th><td class="field-order"><input type="number" name="form-62-order" value="50" class="vIntegerField" min="0" id="id_form-62-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="157" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 공기놀이 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/157/change/">민속놀이 &gt; 민속 공기놀이 세트</a></th><td class="field-order"><input type="number" name="form-63-order" value="50" class="vIntegerField" min="0" id="id_form-63-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="158" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 안전교육 &gt; 어린이 안전조끼"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/158/change/">안전교육 &gt; 어린이 안전조끼</a></th><td class="field-order"><input type="number" name="form-64-order" value="50" class="vIntegerField" min="0" id="id_form-64-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="159" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 안전교육 &gt; 교통안전깃발"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/159/change/">안전교육 &gt; 교통안전깃발</a></th><td class="field-order"><input type="number" name="form-65-order" value="50" class="vIntegerField" min="0" id="id_form-65-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="160" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 색판뒤집기"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/160/change/">신체발달 &gt; 색판뒤집기</a></th><td class="field-order"><input type="number" name="form-66-order" value="50" class="vIntegerField" min="0" id="id_form-66-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="161" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 실팽이 놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/161/change/">민속놀이 &gt; 민속 실팽이 놀이세트</a></th><td class="field-order"><input type="number" name="form-67-order" value="50" class="vIntegerField" min="0" id="id_form-67-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="163" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 안전교육 &gt; 교통안전표지판"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/163/change/">안전교육 &gt; 교통안전표지판</a></th><td class="field-order"><input type="number" name="form-68-order" value="50" class="vIntegerField" min="0" id="id_form-68-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="166" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트 &gt; 사방치기 놀이매트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/166/change/">놀이매트 &gt; 사방치기 놀이매트</a></th><td class="field-order"><input type="number" name="form-69-order" value="50" class="vIntegerField" min="0" id="id_form-69-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="167" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속놀이 10종 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/167/change/">민속놀이 &gt; 민속놀이 10종 세트</a></th><td class="field-order"><input type="number" name="form-70-order" value="50" class="vIntegerField" min="0" id="id_form-70-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="169" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 판제기 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/169/change/">민속놀이 &gt; 민속 판제기 세트</a></th><td class="field-order"><input type="number" name="form-71-order" value="50" class="vIntegerField" min="0" id="id_form-71-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="170" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 발제기 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/170/change/">민속놀이 &gt; 민속 발제기 세트</a></th><td class="field-order"><input type="number" name="form-72-order" value="50" class="vIntegerField" min="0" id="id_form-72-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="173" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 소형 윷놀이 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/173/change/">민속놀이 &gt; 민속 소형 윷놀이 세트</a></th><td class="field-order"><input type="number" name="form-73-order" value="50" class="vIntegerField" min="0" id="id_form-73-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="174" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 줄다리기 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/174/change/">민속놀이 &gt; 민속 줄다리기 세트</a></th><td class="field-order"><input type="number" name="form-74-order" value="50" class="vIntegerField" min="0" id="id_form-74-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="176" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 민속놀이 &gt; 민속 양궁놀이 세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/176/change/">민속놀이 &gt; 민속 양궁놀이 세트</a></th><td class="field-order"><input type="number" name="form-75-order" value="50" class="vIntegerField" min="0" id="id_form-75-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="178" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 놀이매트 &gt; 곤충놀이매트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/178/change/">놀이매트 &gt; 곤충놀이매트</a></th><td class="field-order"><input type="number" name="form-76-order" value="50" class="vIntegerField" min="0" id="id_form-76-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="179" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 골프놀이세트"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/179/change/">신체발달 &gt; 골프놀이세트</a></th><td class="field-order"><input type="number" name="form-77-order" value="50" class="vIntegerField" min="0" id="id_form-77-order"></td></tr>
+
+
+<tr><td class="action-checkbox"><input type="checkbox" name="_selected_action" value="182" class="action-select" aria-label="작업에 대한 객체를 선택합니다. - 신체발달 &gt; 활쏘기, 양궁놀이"></td><th class="field-__str__"><a href="/worldtoy-preview/admin/shop/category/182/change/">신체발달 &gt; 활쏘기, 양궁놀이</a></th><td class="field-order"><input type="number" name="form-78-order" value="50" class="vIntegerField" min="0" id="id_form-78-order"></td></tr>
+
+</tbody>
+</table>
+</div>
+
+
+          
+        
+        
+
+<p class="paginator">
+
+79 제품 분류
+
+<input type="submit" name="_save" class="default" value="저장">
+</p>
+
+        </form>
+      </div>
+      
+        
+      
+    </div>
+  </div>
+
+          
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"/></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"/></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/></symbol>
+</svg>
+<!-- END SVGs -->
+
+<script src="/worldtoy-preview/static/demo.js"></script></body>
+</html>

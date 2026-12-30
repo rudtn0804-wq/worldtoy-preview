@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+
+<html lang="ko-kr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>제품 변경 | 월드토이 관리자</title>
+<link rel="stylesheet" href="/worldtoy-preview/static/admin/css/base.css">
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/dark_mode.css">
+  <script src="/worldtoy-preview/static/admin/js/theme.js"></script>
+
+
+  <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/nav_sidebar.css">
+  <script src="/worldtoy-preview/static/admin/js/nav_sidebar.js" defer></script>
+
+<link rel="stylesheet" href="/worldtoy-preview/static/shop/admin.css"><link rel="stylesheet" href="/worldtoy-preview/static/admin/css/forms.css">
+
+
+<script src="/worldtoy-preview/admin/jsi18n.js"></script>
+<script src="/worldtoy-preview/static/admin/js/vendor/jquery/jquery.js"></script>
+<script src="/worldtoy-preview/static/shop/admin-product.js"></script>
+<script src="/worldtoy-preview/static/admin/js/jquery.init.js"></script>
+<script src="/worldtoy-preview/static/admin/js/core.js"></script>
+<script src="/worldtoy-preview/static/admin/js/inlines.js"></script>
+<script src="/worldtoy-preview/static/admin/js/admin/RelatedObjectLookups.js"></script>
+<script src="/worldtoy-preview/static/admin/js/actions.js"></script>
+<script src="/worldtoy-preview/static/admin/js/urlify.js"></script>
+<script src="/worldtoy-preview/static/admin/js/prepopulate.js"></script>
+<script src="/worldtoy-preview/static/admin/js/vendor/xregexp/xregexp.js"></script>
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/worldtoy-preview/static/admin/css/responsive.css">
+    
+
+<meta name="robots" content="NONE,NOARCHIVE">
+</head>
+
+<body class=" app-shop model-product change-form"
+  data-admin-utc-offset="32400"><p class="demo-note">예시 화면입니다. 거래처, 문의, 매출은 모두 가짜 자료이며 저장과 발송은 되지 않습니다. <a href="/worldtoy-preview/">홈페이지 보기</a></p>
+<a href="#content-start" class="skip-to-content-link">메인 콘텐츠로 이동</a>
+<!-- Container -->
+<div id="container">
+
+    
+    <!-- Header -->
+    
+      <header id="header">
+        <div id="branding">
+        <div id="site-name"><a href="/worldtoy-preview/admin/">월드토이 관리자</a></div>
+        </div>
+        
+        
+        <div id="user-tools">
+            
+                환영합니다,
+                <strong>예시 관리자</strong>.
+            
+            
+                
+                    <a href="/worldtoy-preview/">사이트 보기</a> /
+                
+                
+                    
+                    
+                
+                
+                <form id="logout-form" method="post" >
+                    
+                    <button type="submit">로그아웃</button>
+                </form>
+                
+<button class="theme-toggle">
+  <span class="visually-hidden theme-label-when-auto">테마 토글 (현재 테마:자동)</span>
+  <span class="visually-hidden theme-label-when-light">테마 토글 (현재 테마: 밝음)</span>
+  <span class="visually-hidden theme-label-when-dark">테마 토글 (현재 테마: 어두움)</span>
+  <svg aria-hidden="true" class="theme-icon-when-auto">
+    <use xlink:href="#icon-auto" />
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-dark">
+    <use xlink:href="#icon-moon" />
+  </svg>
+  <svg aria-hidden="true" class="theme-icon-when-light">
+    <use xlink:href="#icon-sun" />
+  </svg>
+</button>
+
+            
+        </div>
+        
+        
+        
+      </header>
+    
+    <!-- END Header -->
+    <nav class="tabs" aria-label="빠른 메뉴"><a href="/worldtoy-preview/admin/">첫 화면</a><a href="/worldtoy-preview/admin/shop/inquiry/">문의</a><a href="/worldtoy-preview/admin/shop/order/">견적·주문</a><a href="/worldtoy-preview/admin/shop/customer/">거래처</a><a href="/worldtoy-preview/admin/shop/companydoc/">보낼 서류</a><a href="/worldtoy-preview/admin/sales/">매출 현황</a><a href="/worldtoy-preview/admin/shop/product/" aria-current="page">제품</a><a href="/worldtoy-preview/admin/shop/stockentry/">재고 기록</a><a href="/worldtoy-preview/admin/shop/category/">제품 분류</a><a href="/worldtoy-preview/admin/shop/slide/">메인 슬라이드</a><a href="/worldtoy-preview/admin/shop/post/">공지·게시글</a><a href="/worldtoy-preview/admin/shop/siteinfo/">회사 정보</a><a href="/worldtoy-preview/admin/shop/user/">회원·직원 계정</a><a href="/worldtoy-preview/admin/papers/">법정 서류·서명</a><a href="/worldtoy-preview/admin/shop/accesslog/">개인정보 접속기록</a><a href="/worldtoy-preview/admin/help/">사용 설명서</a></nav>
+      <nav aria-label="사용자 위치">
+        
+<div class="breadcrumbs">
+<a href="/worldtoy-preview/admin/">홈</a>
+&rsaquo; <a data-off>월드토이</a>
+&rsaquo; <a href="/worldtoy-preview/admin/shop/product/">제품</a>
+&rsaquo; 민속양궁놀이 대형과녁판
+</div>
+
+      </nav>
+    
+    
+
+    <div class="main" id="main">
+      
+        
+          
+<button class="sticky toggle-nav-sidebar" id="toggle-nav-sidebar" aria-label="토글 메뉴"></button>
+<nav class="sticky" id="nav-sidebar" aria-label="사이드바">
+  <input type="search" id="nav-filter"
+         placeholder="필터에 타이핑 시작..."
+         aria-label="탐색 항목 필터링">
+  
+
+
+  
+    <div class="app-menu0 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/inquiry/" class="section" title="거래 관리 애플리케이션의 모델">거래 관리</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-inquiry">
+              <th scope="row" id="menu0-inquiry">
+                
+                  <a href="/worldtoy-preview/admin/shop/inquiry/">문의</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-order">
+              <th scope="row" id="menu0-order">
+                
+                  <a href="/worldtoy-preview/admin/shop/order/">견적·주문</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/order/add/" class="addlink" aria-describedby="menu0-order">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-customer">
+              <th scope="row" id="menu0-customer">
+                
+                  <a href="/worldtoy-preview/admin/shop/customer/">거래처</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/customer/add/" class="addlink" aria-describedby="menu0-customer">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-companydoc">
+              <th scope="row" id="menu0-companydoc">
+                
+                  <a href="/worldtoy-preview/admin/shop/companydoc/">보낼 서류</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/companydoc/add/" class="addlink" aria-describedby="menu0-companydoc">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-sales">
+              <th scope="row" id="menu0-sales">
+                
+                  <a href="/worldtoy-preview/admin/sales/">매출 현황</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu1 module current-app">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/product/" class="section" title="제품 관리 애플리케이션의 모델">제품 관리</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-product current-model">
+              <th scope="row" id="menu1-product">
+                
+                  <a href="/worldtoy-preview/admin/shop/product/" aria-current="page">제품</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/product/add/" class="addlink" aria-describedby="menu1-product">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-stockentry">
+              <th scope="row" id="menu1-stockentry">
+                
+                  <a href="/worldtoy-preview/admin/shop/stockentry/">재고 기록</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/stockentry/add/" class="addlink" aria-describedby="menu1-stockentry">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-category">
+              <th scope="row" id="menu1-category">
+                
+                  <a href="/worldtoy-preview/admin/shop/category/">제품 분류</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/category/add/" class="addlink" aria-describedby="menu1-category">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu2 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/slide/" class="section" title="홈페이지 애플리케이션의 모델">홈페이지</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-slide">
+              <th scope="row" id="menu2-slide">
+                
+                  <a href="/worldtoy-preview/admin/shop/slide/">메인 슬라이드</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/slide/add/" class="addlink" aria-describedby="menu2-slide">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-post">
+              <th scope="row" id="menu2-post">
+                
+                  <a href="/worldtoy-preview/admin/shop/post/">공지·게시글</a>
+                
+              </th>
+
+              
+                <td><a href="/worldtoy-preview/admin/shop/post/add/" class="addlink" aria-describedby="menu2-post">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-siteinfo">
+              <th scope="row" id="menu2-siteinfo">
+                
+                  <a href="/worldtoy-preview/admin/shop/siteinfo/">회사 정보</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+    <div class="app-menu3 module">
+      <table>
+        <caption>
+          <a href="/worldtoy-preview/admin/shop/user/" class="section" title="회원·보안 애플리케이션의 모델">회원·보안</a>
+        </caption>
+        <thead class="visually-hidden">
+          <tr>
+            <th scope="col">모델 이름</th>
+            <th scope="col">링크 추가</th>
+            <th scope="col">변경 또는 표시 링크</th>
+          </tr>
+        </thead>
+        
+          
+            <tr class="model-user">
+              <th scope="row" id="menu3-user">
+                
+                  <a href="/worldtoy-preview/admin/shop/user/">회원·직원 계정</a>
+                
+              </th>
+
+              
+                <td><a data-off class="addlink" aria-describedby="menu3-user">추가</a></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-papers">
+              <th scope="row" id="menu3-papers">
+                
+                  <a href="/worldtoy-preview/admin/papers/">법정 서류·서명</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-accesslog">
+              <th scope="row" id="menu3-accesslog">
+                
+                  <a href="/worldtoy-preview/admin/shop/accesslog/">개인정보 접속기록</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+          
+            <tr class="model-help">
+              <th scope="row" id="menu3-help">
+                
+                  <a href="/worldtoy-preview/admin/help/">사용 설명서</a>
+                
+              </th>
+
+              
+                <td></td>
+              
+
+              
+            </tr>
+          
+        
+      </table>
+    </div>
+  
+
+
+</nav>
+
+        
+      
+      <main id="content-start" class="content" tabindex="-1">
+        
+          
+        
+        <!-- Content -->
+        <div id="content" class="colM">
+          
+          <h1>제품 변경</h1><details class="guide"><summary>이 화면은 어떻게 쓰나요?</summary><div>
+<p>휴대폰이나 카메라로 찍은 사진을 그대로 올리면 크기를 자동으로 맞춥니다. ‘홈페이지에 표시’를 끄면 손님에게 보이지 않습니다. 기준 단가와 재고는 관리자만 봅니다.</p>
+
+<p><a href="/worldtoy-preview/admin/help/">전체 설명서 보기</a></p></div></details>
+
+          <h2>민속양궁놀이 대형과녁판</h2>
+          <div id="content-main">
+
+
+  <ul class="object-tools">
+    
+      
+
+<li>
+    
+    <a data-off class="historylink">히스토리</a>
+</li>
+<li><a data-off class="viewsitelink">사이트에서 보기</a></li>
+
+
+    
+  </ul>
+
+
+<form enctype="multipart/form-data" method="post" id="product_form" novalidate>
+<div>
+
+
+
+
+
+
+
+  <fieldset class="module aligned " aria-labelledby="fieldset-0-0-heading">
+    
+        
+        <h2 id="fieldset-0-0-heading" class="fieldset-heading">기본 정보</h2>
+        
+    
+    
+    
+        <div class="form-row field-name">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label class="required" for="id_name">제품명:</label>
+                                
+                                    <input type="text" name="name" value="민속양궁놀이 대형과녁판" class="vTextField" maxlength="120" required id="id_name">
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-image">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label class="required" for="id_image">대표 사진:</label>
+                                
+                                    <p class="file-upload">현재: <a href="/worldtoy-preview/media/products/images_web_product_big_202403_78710a733f333747dab939a81766e684.webp">products/images_web_product_big_202403_78710a733f333747dab939a81766e684.webp</a><br>
+변경:
+<input type="file" name="image" accept="image/jpeg,image/png,image/webp,image/gif" id="id_image"></p>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-status">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label class="required">상태:</label>
+                                
+                                    <div id="id_status"><div>
+    <label for="id_status_0"><input type="radio" name="status" value="available" required id="id_status_0" checked>
+ 발주 가능</label>
+
+</div><div>
+    <label for="id_status_1"><input type="radio" name="status" value="made" required id="id_status_1">
+ 주문 제작</label>
+
+</div><div>
+    <label for="id_status_2"><input type="radio" name="status" value="ask" required id="id_status_2">
+ 재고 문의</label>
+
+</div><div>
+    <label for="id_status_3"><input type="radio" name="status" value="soldout" required id="id_status_3">
+ 일시 품절</label>
+
+</div><div>
+    <label for="id_status_4"><input type="radio" name="status" value="ended" required id="id_status_4">
+ 단종</label>
+
+</div>
+</div>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-summary">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_summary">제품 특징:</label>
+                                
+                                    <textarea name="summary" cols="40" rows="10" class="vLargeTextField" id="id_summary">
+</textarea>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    
+</fieldset>
+
+
+  <fieldset class="module aligned " aria-labelledby="fieldset-0-1-heading">
+    
+        
+        <h2 id="fieldset-0-1-heading" class="fieldset-heading">상세 내용</h2>
+        
+    
+    
+    
+        <div class="form-row field-new_images">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_new_images">완성된 상세 그림 추가:</label>
+                                
+                                    <input type="file" name="new_images" multiple accept="image/jpeg,image/png,image/webp,image/gif" aria-describedby="id_new_images_helptext" id="id_new_images">
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_new_images_helptext">
+                            <div>여러 장을 한 번에 고를 수 있습니다. 카메라 원본 그대로 올리세요. 크기는 자동으로 맞춥니다.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-description">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_description">상세 설명:</label>
+                                
+                                    <textarea name="description" cols="40" rows="10" class="vLargeTextField" aria-describedby="id_description_helptext" id="id_description">
+</textarea>
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_description_helptext">
+                            <div>크기·구성·재질·인증번호 등을 글로 적으면 검색과 휴대폰 화면에 유리합니다.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    
+</fieldset>
+
+
+  <fieldset class="module aligned " aria-labelledby="fieldset-0-2-heading">
+    
+        
+        <h2 id="fieldset-0-2-heading" class="fieldset-heading">분류</h2>
+        
+    
+    
+    
+        <div class="form-row field-categories">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label>분류:</label>
+                                
+                                    <div class="cat-groups"><details open><summary>최신제품</summary><label><input type="checkbox" name="categories" value="120" checked> 최신제품 전체</label></details><details><summary>헝겊인형</summary><label><input type="checkbox" name="categories" value="26"> 헝겊인형 전체</label><label><input type="checkbox" name="categories" value="49"> 성교육인형세트</label><label><input type="checkbox" name="categories" value="90"> 동물삑삑이인형</label><label><input type="checkbox" name="categories" value="127"> 실사동물가축20종세트</label><label><input type="checkbox" name="categories" value="128"> 실사해양생물20종세트</label><label><input type="checkbox" name="categories" value="129"> 실사공룡탐험20종세트</label><label><input type="checkbox" name="categories" value="137"> 치카치카양치놀이(손인형공용)</label><label><input type="checkbox" name="categories" value="138"> 가축농장8종(손인형공용)</label></details><details><summary>손인형극장</summary><label><input type="checkbox" name="categories" value="122"> 손인형극장 전체</label><label><input type="checkbox" name="categories" value="46"> 직업손인형세트</label><label><input type="checkbox" name="categories" value="48"> 세계손인형세트</label><label><input type="checkbox" name="categories" value="121"> 치카치카양치놀이</label><label><input type="checkbox" name="categories" value="132"> 가축농장손인형8종세트</label><label><input type="checkbox" name="categories" value="134"> 손가락인형-동물5종</label><label><input type="checkbox" name="categories" value="135"> 손가락인형-가축5종</label><label><input type="checkbox" name="categories" value="136"> 손가락인형-가족6종</label></details><details><summary>안전교육</summary><label><input type="checkbox" name="categories" value="131"> 안전교육 전체</label><label><input type="checkbox" name="categories" value="124"> 소방안전 소화기</label><label><input type="checkbox" name="categories" value="140"> 교통안전놀이5종세트</label><label><input type="checkbox" name="categories" value="158"> 어린이 안전조끼</label><label><input type="checkbox" name="categories" value="159"> 교통안전깃발</label><label><input type="checkbox" name="categories" value="163"> 교통안전표지판</label></details><details><summary>놀이매트</summary><label><input type="checkbox" name="categories" value="24"> 놀이매트 전체</label><label><input type="checkbox" name="categories" value="29"> 5종자동차놀이매트</label><label><input type="checkbox" name="categories" value="30"> 6종자동차세트</label><label><input type="checkbox" name="categories" value="31"> 자동차길매트</label><label><input type="checkbox" name="categories" value="43"> 낚시놀이매트</label><label><input type="checkbox" name="categories" value="166"> 사방치기 놀이매트</label><label><input type="checkbox" name="categories" value="178"> 곤충놀이매트</label></details><details open open><summary>민속놀이</summary><label><input type="checkbox" name="categories" value="25" checked> 민속놀이 전체</label><label><input type="checkbox" name="categories" value="32"> 민속 대형윷놀이세트</label><label><input type="checkbox" name="categories" value="33"> 민속 중형윷놀이세트</label><label><input type="checkbox" name="categories" value="44"> 민속투호놀이세트</label><label><input type="checkbox" name="categories" value="45"> 민속투호화살세트</label><label><input type="checkbox" name="categories" value="141"> 민속 버나돌리기세트</label><label><input type="checkbox" name="categories" value="142"> 민속딱지놀이세트</label><label><input type="checkbox" name="categories" value="147"> 민속사방치기놀이세트</label><label><input type="checkbox" name="categories" value="155"> 민속 팽이치기 놀이 세트</label><label><input type="checkbox" name="categories" value="156"> 민속 오재미 놀이 세트</label><label><input type="checkbox" name="categories" value="157"> 민속 공기놀이 세트</label><label><input type="checkbox" name="categories" value="161"> 민속 실팽이 놀이세트</label><label><input type="checkbox" name="categories" value="167"> 민속놀이 10종 세트</label><label><input type="checkbox" name="categories" value="169"> 민속 판제기 세트</label><label><input type="checkbox" name="categories" value="170"> 민속 발제기 세트</label><label><input type="checkbox" name="categories" value="173"> 민속 소형 윷놀이 세트</label><label><input type="checkbox" name="categories" value="174"> 민속 줄다리기 세트</label><label><input type="checkbox" name="categories" value="176" checked> 민속 양궁놀이 세트</label></details><details open open><summary>신체발달</summary><label><input type="checkbox" name="categories" value="56" checked> 신체발달 전체</label><label><input type="checkbox" name="categories" value="57"> 스노우볼세트</label><label><input type="checkbox" name="categories" value="59"> 샌드백세트</label><label><input type="checkbox" name="categories" value="60"> 대형링걸이세트</label><label><input type="checkbox" name="categories" value="123"> 헝겊주사위&amp;무지개공</label><label><input type="checkbox" name="categories" value="133"> 공룡다트</label><label><input type="checkbox" name="categories" value="160"> 색판뒤집기</label><label><input type="checkbox" name="categories" value="179"> 골프놀이세트</label><label><input type="checkbox" name="categories" value="182" checked> 활쏘기, 양궁놀이</label></details><details><summary>블록퍼즐</summary><label><input type="checkbox" name="categories" value="27"> 블록퍼즐 전체</label><label><input type="checkbox" name="categories" value="34"> 주사위퍼즐세트</label><label><input type="checkbox" name="categories" value="35"> 동물자석퍼즐세트</label><label><input type="checkbox" name="categories" value="51"> 벽돌블록세트</label><label><input type="checkbox" name="categories" value="52"> 칼라블록세트</label></details><details><summary>소꿉놀이</summary><label><input type="checkbox" name="categories" value="28"> 소꿉놀이 전체</label><label><input type="checkbox" name="categories" value="53"> 헝겊그릇세트</label><label><input type="checkbox" name="categories" value="54"> 간식놀이세트</label><label><input type="checkbox" name="categories" value="55"> 과일야채세트</label></details><details><summary>공간수납</summary><label><input type="checkbox" name="categories" value="62"> 공간수납 전체</label><label><input type="checkbox" name="categories" value="63"> 수납벽걸이大</label><label><input type="checkbox" name="categories" value="64"> 수납벽걸이中</label></details><details><summary>OEM제작</summary><label><input type="checkbox" name="categories" value="68"> OEM제작 전체</label><label><input type="checkbox" name="categories" value="65"> 학습체험의상</label><label><input type="checkbox" name="categories" value="73"> 가방 &amp; 보조가방</label><label><input type="checkbox" name="categories" value="87"> 주사위놀이</label><label><input type="checkbox" name="categories" value="88"> 기능성 볼 &amp; 공놀이</label><label><input type="checkbox" name="categories" value="99"> 헝겊동물인형</label><label><input type="checkbox" name="categories" value="101"> 야구놀이 &amp; 안전다트</label><label><input type="checkbox" name="categories" value="103"> 공간생활소품</label><label><input type="checkbox" name="categories" value="114"> 기타 제작상품</label><label><input type="checkbox" name="categories" value="139"> 캐릭터·팬덤아이돌인형</label></details></div>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    
+</fieldset>
+
+
+  <fieldset class="module aligned " aria-labelledby="fieldset-0-3-heading">
+    
+        
+        <h2 id="fieldset-0-3-heading" class="fieldset-heading">공개</h2>
+        
+    
+    
+    
+        <div class="form-row field-is_published">
+            
+            
+                <div>
+                    
+                        <div class="flex-container checkbox-row">
+                            
+                                <input type="checkbox" name="is_published" id="id_is_published" checked><label class="vCheckboxLabel" for="id_is_published">홈페이지에 표시</label>
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-is_featured">
+            
+            
+                <div>
+                    
+                        <div class="flex-container checkbox-row">
+                            
+                                <input type="checkbox" name="is_featured" id="id_is_featured" checked><label class="vCheckboxLabel" for="id_is_featured">메인 화면에 표시</label>
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    
+</fieldset>
+
+
+  <fieldset class="module aligned " aria-labelledby="fieldset-0-4-heading">
+    
+        
+        <h2 id="fieldset-0-4-heading" class="fieldset-heading">단가와 재고</h2>
+        
+    
+    
+        <div class="description">관리자만 보는 정보입니다. 홈페이지에는 나오지 않습니다.</div>
+    
+    
+        <div class="form-row field-price">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_price">기준 단가(원):</label>
+                                
+                                    <input type="number" name="price" value="34000" class="vIntegerField" min="0" aria-describedby="id_price_helptext" id="id_price">
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_price_helptext">
+                            <div>견적·주문에서 단가를 비워 두면 이 금액을 씁니다. 홈페이지에는 보이지 않습니다.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-stock">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label>재고:</label>
+                                
+                                    <div class="readonly">200</div>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-stock_min">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_stock_min">재고 부족 기준:</label>
+                                
+                                    <input type="number" name="stock_min" value="10" class="vIntegerField" min="0" aria-describedby="id_stock_min_helptext" id="id_stock_min">
+                                
+                            
+                        </div>
+                    
+                        <div class="help" id="id_stock_min_helptext">
+                            <div>남은 수량이 이 숫자 이하이면 첫 화면에서 알려 줍니다. 비워 두면 알리지 않습니다.</div>
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    
+</fieldset>
+
+
+  <fieldset class="module aligned collapse" aria-labelledby="fieldset-0-5-heading">
+    
+        <details><summary>
+        <h2 id="fieldset-0-5-heading" class="fieldset-heading">관리용 정보</h2>
+        </summary>
+    
+    
+    
+        <div class="form-row field-code">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label for="id_code">상품코드:</label>
+                                
+                                    <input type="text" name="code" value="P00000KF" class="vTextField" maxlength="30" id="id_code">
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+        <div class="form-row field-source_note">
+            
+            
+                <div>
+                    
+                        <div class="flex-container">
+                            
+                                <label>이전 사이트 상태 표기:</label>
+                                
+                                    <div class="readonly">발주가능/전화문의</div>
+                                
+                            
+                        </div>
+                    
+                </div>
+            
+            
+        </div>
+    
+    </details>
+</fieldset>
+
+
+
+
+
+
+
+
+    <fieldset class="module blocks" id="blocks-group"><h2>상세페이지 만들기</h2>
+<input type="hidden" name="blocks-TOTAL_FORMS" value="0" id="id_blocks-TOTAL_FORMS"><input type="hidden" name="blocks-INITIAL_FORMS" value="0" id="id_blocks-INITIAL_FORMS"><input type="hidden" name="blocks-MIN_NUM_FORMS" value="0" id="id_blocks-MIN_NUM_FORMS"><input type="hidden" name="blocks-MAX_NUM_FORMS" value="1000" id="id_blocks-MAX_NUM_FORMS">
+<ol></ol>
+<div class="add" hidden><p class="help">넣을 칸을 고르세요. 사진과 글만 넣으면 디자인은 자동으로 맞춰집니다.</p><button type="button" data-add="big">+ 큰 사진</button><button type="button" data-add="side">+ 사진 옆 설명</button><button type="button" data-add="pair">+ 사진 2장</button><button type="button" data-add="points">+ 특징</button><button type="button" data-add="table">+ 제품 정보 표</button><button type="button" data-add="notice">+ 주의사항</button></div>
+<template><li data-kind="big"><input type="hidden" name="blocks-__prefix__-id" id="id_blocks-__prefix__-id"><input type="hidden" name="blocks-__prefix__-product" value="265" id="id_blocks-__prefix__-product">
+<div class="tools"><select name="blocks-__prefix__-kind" id="id_blocks-__prefix__-kind">
+  <option value="big" selected>큰 사진</option>
+
+  <option value="side">사진 옆 설명</option>
+
+  <option value="pair">사진 2장</option>
+
+  <option value="points">특징</option>
+
+  <option value="table">제품 정보 표</option>
+
+  <option value="notice">주의사항</option>
+
+</select><span class="ord">순서 <input type="number" name="blocks-__prefix__-order" value="0" class="vIntegerField" min="0" id="id_blocks-__prefix__-order"></span><button type="button" data-move="-1" aria-label="위로 옮기기" hidden>▲</button><button type="button" data-move="1" aria-label="아래로 옮기기" hidden>▼</button><label class="del"><input type="checkbox" name="blocks-__prefix__-DELETE" id="id_blocks-__prefix__-DELETE"> 삭제</label></div>
+<div class="f f-image"><label for="id_blocks-__prefix__-image">사진:</label><input type="file" name="blocks-__prefix__-image" accept="image/jpeg,image/png,image/webp,image/gif" id="id_blocks-__prefix__-image"></div>
+<div class="f f-image2"><label for="id_blocks-__prefix__-image2">두 번째 사진:</label><input type="file" name="blocks-__prefix__-image2" accept="image/jpeg,image/png,image/webp,image/gif" id="id_blocks-__prefix__-image2"></div>
+<div class="f f-title"><label for="id_blocks-__prefix__-title">제목:</label><input type="text" name="blocks-__prefix__-title" class="vTextField" maxlength="100" id="id_blocks-__prefix__-title"></div>
+<div class="f f-text"><label for="id_blocks-__prefix__-text">내용:</label><textarea name="blocks-__prefix__-text" cols="40" rows="10" class="vLargeTextField" id="id_blocks-__prefix__-text">
+</textarea><p class="help hint hint-points">한 줄에 특징 하나씩. 예) 안전한 원단: 아이 피부에 닿아도 부드러워요</p><p class="help hint hint-table">한 줄에 하나씩. 예) 크기: 가로 30cm × 세로 20cm</p></div></li>
+</template></fieldset>
+
+
+    <fieldset class="module photos" id="images-group"><h2>완성된 상세 그림 2장</h2>
+<input type="hidden" name="images-TOTAL_FORMS" value="2" id="id_images-TOTAL_FORMS"><input type="hidden" name="images-INITIAL_FORMS" value="2" id="id_images-INITIAL_FORMS"><input type="hidden" name="images-MIN_NUM_FORMS" value="0" id="id_images-MIN_NUM_FORMS"><input type="hidden" name="images-MAX_NUM_FORMS" value="0" id="id_images-MAX_NUM_FORMS">
+
+<ol><li><input type="hidden" name="images-0-id" value="177" id="id_images-0-id"><input type="hidden" name="images-0-product" value="265" id="id_images-0-product"><a href="/worldtoy-preview/media/products/detail/images_web_upload_NNEditor_20240313_c94f9354d22fccfc9d8ef9cbae983fbc.webp" target="_blank"><img src="/worldtoy-preview/media/products/detail/images_web_upload_NNEditor_20240313_c94f9354d22fccfc9d8ef9cbae983fbc.webp" alt="민속양궁놀이 대형과녁판 상세 설명 1" loading="lazy"></a>
+<div class="tools"><span class="ord">순서 <input type="number" name="images-0-order" value="1" class="vIntegerField" min="0" id="id_images-0-order"></span><button type="button" data-move="-1" aria-label="앞으로 옮기기" hidden>◀</button><button type="button" data-move="1" aria-label="뒤로 옮기기" hidden>▶</button><label class="del"><input type="checkbox" name="images-0-DELETE" id="id_images-0-DELETE"> 삭제</label></div></li><li><input type="hidden" name="images-1-id" value="178" id="id_images-1-id"><input type="hidden" name="images-1-product" value="265" id="id_images-1-product"><a href="/worldtoy-preview/media/products/detail/images_web_upload_NNEditor_20240313_e5baec4387b1d7f67ba33bda452ca3ec.webp" target="_blank"><img src="/worldtoy-preview/media/products/detail/images_web_upload_NNEditor_20240313_e5baec4387b1d7f67ba33bda452ca3ec.webp" alt="민속양궁놀이 대형과녁판 상세 설명 2" loading="lazy"></a>
+<div class="tools"><span class="ord">순서 <input type="number" name="images-1-order" value="2" class="vIntegerField" min="0" id="id_images-1-order"></span><button type="button" data-move="-1" aria-label="앞으로 옮기기" hidden>◀</button><button type="button" data-move="1" aria-label="뒤로 옮기기" hidden>▶</button><label class="del"><input type="checkbox" name="images-1-DELETE" id="id_images-1-DELETE"> 삭제</label></div></li></ol></fieldset>
+
+
+
+
+
+
+
+<div class="submit-row">
+
+<input type="submit" value="저장" class="default" name="_save">
+
+<input type="submit" value="저장 및 다른 이름으로 추가" name="_addanother">
+<input type="submit" value="저장 및 편집 계속" name="_continue">
+
+
+    
+    <a data-off class="deletelink">삭제</a>
+
+<input type="submit" value="저장하고 페이지 보기" name="_view">
+</div>
+
+
+
+    <script id="django-admin-form-add-constants"
+            src="/worldtoy-preview/static/admin/js/change_form.js"
+            
+            async>
+    </script>
+
+
+
+
+<script id="django-admin-prepopulated-fields-constants"
+        src="/worldtoy-preview/static/admin/js/prepopulate_init.js"
+        data-prepopulated-fields="[]">
+</script>
+
+
+</div>
+</form></div>
+
+          
+          <br class="clear">
+        </div>
+        <!-- END Content -->
+      </main>
+    </div>
+    <footer id="footer"></footer>
+</div>
+<!-- END Container -->
+
+<!-- SVGs -->
+<svg xmlns="http://www.w3.org/2000/svg" class="base-svgs">
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-auto"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm0-2V4a8 8 0 1 0 0 16z"/></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-moon"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"/></symbol>
+  <symbol viewBox="0 0 24 24" width="1.5rem" height="1.5rem" id="icon-sun"><path d="M0 0h24v24H0z" fill="currentColor"/><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/></symbol>
+</svg>
+<!-- END SVGs -->
+
+<script src="/worldtoy-preview/static/demo.js"></script></body>
+</html>
